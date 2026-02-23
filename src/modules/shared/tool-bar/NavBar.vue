@@ -18,9 +18,9 @@
 
     <div class="relative max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
       <!-- Logo -->
-      <div class="flex rounded-3xl shadow-sm hover:shadow-xl border border-stone-100">
+      <div class="flex rounded-xl shadow-sm hover:shadow-xl border border-stone-100 bg-white/95">
         <div class="flex items-center">
-          <img :src="KhageeLogo" alt="Khagee" class="h-16 w-auto object-contain" />
+          <img :src="KhageeLogo" alt="Khagee" class="h-12 w-auto object-contain" />
         </div>
       </div>
 
@@ -49,7 +49,7 @@
 
 <script setup lang="ts">
 import { ref, onMounted, onUnmounted } from 'vue'
-import KhageeLogo from '@/assets/Khagee_logo.jpeg'
+import KhageeLogo from '@/assets/Khagee_logo.png'
 
 const scrolled = ref(false)
 
